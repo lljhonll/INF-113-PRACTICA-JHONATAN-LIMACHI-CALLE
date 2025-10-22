@@ -1,0 +1,83 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background:#000c1f;
+    color:white;}
+.menu{
+    background:#000c1f;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 20px
+}
+.nav li{
+    display:inline-block;
+    margin:0 10px;
+}
+.nav a{
+    color:white;
+    text-decoration:none;
+}
+.user{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+.user img{
+    width:35px;
+    height:35px;
+    border-radius:50%;
+}
+.principal{
+    text-align:center;
+    padding:40px;
+    background:#1e293b;
+}
+.filtros{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    flex-wrap:wrap;
+    margin:20px 0;
+}
+select,button{
+    padding:6px;
+    border:none;
+    border-radius:5px;
+}
+.lista{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+}
+.empleo{
+    background:#333863;
+    width:230px;
+    padding:10px;
+    border-radius:5px;
+    text-align:left;
+}
+.empleo button{
+    background:blue;
+    color:white;
+    border:none;
+    border-radius:5px;
+    padding:5px 10px;
+}
+.paginacion{
+    margin-top:20px;
+}
+.paginacion a{
+    color:white;
+    margin:0 5px;
+    text-decoration:none;
+    border:1px solid #dbeafe;
+    padding:4px 8px;
+    border-radius:4px;
+}
+.pie{
+    background:#04001a;
+    text-align:center;
+    padding:10px;
+}
